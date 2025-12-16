@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# Audio files (commented out to allow azaan files in repo)
+# azaan/*.mp3
+# azaan/*.wav
+# azaan/*.m4a
+
+# Local configuration (if you want to exclude personal settings)
+# config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
